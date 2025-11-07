@@ -1,6 +1,7 @@
 import React from "react";
 import { Container, Row, Col } from "react-bootstrap";
 import myImg from "../../Assets/avatar.svg";
+import phos from "../../Assets/phos.png"
 import Tilt from "react-parallax-tilt";
 
 function Home2() {
@@ -13,43 +14,41 @@ function Home2() {
               LET ME <span className="purple"> INTRODUCE </span> MYSELF
             </h1>
             <p className="home-about-body">
-              I’m a Software Engineer who loves transforming ideas into
-              reliable, scalable products. Over time, I’ve explored several
-              technologies and found my passion in building high-performance
-              systems and intuitive user experiences.
+              I’m an aspiring Data Scientist with a 
+              strong foundation in Mathematics and
+              a passion for solving complex problems through technology.
               <br />
               <br />
               I’m proficient in
               <i>
                 <b className="purple">
                   {" "}
-                  JavaScript, C++, Rust, Node.js, and Java{" "}
+                  Python, JavaScript, R, Mathematica{" "}
                 </b>
               </i>
-              — and I enjoy working across both backend and frontend stacks.
+              — and comfortable working across both backend and frontend development.
               <br />
               <br />
-              My key areas of interest include developing
+              My main interests include
               <i>
                 <b className="purple">
                   {" "}
-                  Web Applications, Blockchain Solutions,{" "}
+                  Probability Theory, Statistics, Machine Learning, Deep Learning{" "}
                 </b>
               </i>
-              and exploring new ways to bridge on-chain and off-chain systems.
               <br />
               <br />
-              Whenever possible, I love building projects with
-              <b className="purple"> Node.js </b> and modern frameworks like{" "}
+              Whenever possible, I like building projects with modern frameworks such as{" "}
               <i>
-                <b className="purple">React.js</b> and{" "}
-                <b className="purple">Next.js</b>.
+                <b className="purple">React.js</b> ,{" "}
+                <b className="purple">Next.js</b> and {" "}
+                <b className="purple">FastApi</b>.
               </i>
             </p>
           </Col>
           <Col md={4} className="myAvtar">
             <Tilt>
-              <img src={myImg} className="img-fluid" alt="avatar" />
+              <img src={phos} className="img-fluid" alt="avatar" />
             </Tilt>
           </Col>
         </Row>
